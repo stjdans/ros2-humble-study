@@ -24,12 +24,10 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'circle_node=move.circle_node:main',
-            'triangle_node=move.triangle_node:main',
-            'rectangle_node=move.rectangle_node:main',
             'scan_log=move.scan_log:main',
             'log_telop=move.log_telop:main',
             'log_telop_pyinput=move.log_telop_pyinput:main',
+            'telop=move.telop:main',
         ],
     },
 )
