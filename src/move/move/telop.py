@@ -80,7 +80,6 @@ def keyboard_loop(node):
         return
 
     mapped_key = key.lower() if len(key) == 1 else key
-    print("mapped_key: ", mapped_key)
     if mapped_key in KEY_MAP:
         action = KEY_MAP[mapped_key]
 
@@ -94,7 +93,6 @@ def keyboard_loop(node):
         elif action == 3:
             twist.linear.x = 0.0
 
-        node.direct = action
         node.cmd_vel_pub.publish(twist)
     else:
         node.get_logger().warning(f"🚫 잘못된 키: {mapped_key}")    
